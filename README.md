@@ -26,12 +26,12 @@ Small tools with live demos. Each README says where your data goes.
 
 | Tool | What it does | Demo |
 |---|---|---|
-| [bg-remover](https://github.com/Sofiasalazar/bg-remover) | Removes image backgrounds in the browser, no upload | [open](https://bg-remover-seven-mu.vercel.app) |
 | [read-aloud](https://github.com/Sofiasalazar/read-aloud) | Text to speech with word-level highlighting | [open](https://read-aloud-rouge-phi.vercel.app) |
 | [screen-recorder](https://github.com/Sofiasalazar/screen-recorder) | Screen recording with camera overlay and microphone | [open](https://screen-recorder-dusky.vercel.app) |
 | [diagram-studio](https://github.com/Sofiasalazar/diagram-studio) | Excalidraw diagrams with tabs, size presets and export | [open](https://diagram-studio-nine.vercel.app) |
 | [meeting-agenda-builder](https://github.com/Sofiasalazar/meeting-agenda-builder) | Speak your topics, get a timed agenda | [open](https://meeting-agenda-builder.vercel.app) |
-| [agenticsis-slides](https://github.com/Sofiasalazar/agenticsis-slides) | Slide decks with data charts, using your own Anthropic key | [open](https://agenticsis-slides.vercel.app) |
+| [meeting-summarizer](https://github.com/Sofiasalazar/meeting-summarizer) | Meeting transcript to summary, decisions and action items | [open](https://meeting-summarizer-lilac.vercel.app) |
+| [dictation-app](https://github.com/Sofiasalazar/dictation-app) | Speak and get an editable transcript you can copy | [open](https://dictation-app-six.vercel.app) |
 
 ---
 

@@ -22,16 +22,16 @@ Agenticsis is a Swiss AI agentic systems consultancy founded in January 2026 by 
 
 ## Free tools
 
-Small tools with live demos. Each README says where your data goes.
+Small tools with live demos, open source under Apache-2.0 in the [Agenticsis-ch](https://github.com/Agenticsis-ch) organisation. Each README says where your data goes.
 
 | Tool | What it does | Demo |
 |---|---|---|
-| [read-aloud](https://github.com/Sofiasalazar/read-aloud) | Text to speech with word-level highlighting | [open](https://read-aloud-rouge-phi.vercel.app) |
-| [screen-recorder](https://github.com/Sofiasalazar/screen-recorder) | Screen recording with camera overlay and microphone | [open](https://screen-recorder-dusky.vercel.app) |
-| [diagram-studio](https://github.com/Sofiasalazar/diagram-studio) | Excalidraw diagrams with tabs, size presets and export | [open](https://diagram-studio-nine.vercel.app) |
-| [meeting-agenda-builder](https://github.com/Sofiasalazar/meeting-agenda-builder) | Speak your topics, get a timed agenda | [open](https://meeting-agenda-builder.vercel.app) |
-| [meeting-summarizer](https://github.com/Sofiasalazar/meeting-summarizer) | Meeting transcript to summary, decisions and action items | [open](https://meeting-summarizer-lilac.vercel.app) |
-| [dictation-app](https://github.com/Sofiasalazar/dictation-app) | Speak and get an editable transcript you can copy | [open](https://dictation-app-six.vercel.app) |
+| [read-aloud](https://github.com/Agenticsis-ch/read-aloud) | Text to speech with word-level highlighting | [open](https://read-aloud-rouge-phi.vercel.app) |
+| [screen-recorder](https://github.com/Agenticsis-ch/screen-recorder) | Screen recording with camera overlay and microphone | [open](https://screen-recorder-dusky.vercel.app) |
+| [diagram-studio](https://github.com/Agenticsis-ch/diagram-studio) | Excalidraw diagrams with tabs, size presets and export | [open](https://diagram-studio-nine.vercel.app) |
+| [meeting-agenda-builder](https://github.com/Agenticsis-ch/meeting-agenda-builder) | Speak your topics, get a timed agenda | [open](https://meeting-agenda-builder.vercel.app) |
+| [meeting-summarizer](https://github.com/Agenticsis-ch/meeting-summarizer) | Meeting transcript to summary, decisions and action items | [open](https://meeting-summarizer-lilac.vercel.app) |
+| [dictation-app](https://github.com/Agenticsis-ch/dictation-app) | Speak and get an editable transcript you can copy | [open](https://dictation-app-six.vercel.app) |
 
 ---
 
